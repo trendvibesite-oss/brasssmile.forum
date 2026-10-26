@@ -92,6 +92,12 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
   if (slug.toLowerCase() === "about-aelftech-com") {
     redirect("/about-aelftech-com");
   }
+  if (slug.toLowerCase() === "glorvix-com") {
+    redirect("/glorvix-com");
+  }
+  if (slug.toLowerCase() === "pressvibepulse-com") {
+    redirect("/pressvibepulse-com");
+  }
 
   const article = getArticleBySlug(slug);
 
