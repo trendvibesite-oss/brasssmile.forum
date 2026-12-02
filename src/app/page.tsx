@@ -84,6 +84,11 @@ export default function HomePage() {
   return (
     <>
       <script
+        async
+        src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7915952680250832"
+        crossOrigin="anonymous"
+      />
+      <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
