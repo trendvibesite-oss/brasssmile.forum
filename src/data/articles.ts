@@ -33,6 +33,75 @@ export interface Article {
 
 export const ARTICLES: Article[] = [
   {
+  "slug": "modo-us",
+  "customPath": "/modo-us",
+  "title": "Understanding Modo Us: A Comprehensive Guide to Sweepstakes Casinos",
+  "excerpt": "Explore this topic, its unique features, and how it stands against other sweepstakes casinos. Learn about its loyalty programs and legal considerations.",
+  "categorySlug": "services",
+  "categoryName": "Services",
+  "publishedDate": "2026-12-09",
+  "modifiedDate": "2026-12-09",
+  "author": {
+    "name": "BrassSmile Editorial Desk",
+    "role": "Digital Publishing & Research Verification Team"
+  },
+  "readingTime": "8 min read",
+  "featuredImage": "/images/auto-modo-us.svg",
+  "heroImageAlt": "Understanding Modo Us: A Comprehensive Guide to Sweepstakes Casinos",
+  "keyTakeaways": [
+    "this topic uses unique GC/SC mechanics.",
+    "Compare this topic with top alternatives.",
+    "Understand this topic's legal and redemption rules.",
+    "Learn about this topic's loyalty and reward structures.",
+    "Explore user feedback and site reliability."
+  ],
+  "toc": [
+    {
+      "id": "what-is-modo-us",
+      "title": "What is Modo Us?"
+    },
+    {
+      "id": "modo-us-vs-competitors",
+      "title": "Modo Us vs Competitors"
+    },
+    {
+      "id": "user-experience-and-support",
+      "title": "User Experience and Support at Modo Us"
+    }
+  ],
+  "body": [
+    "Modo Us is a popular platform in the sweepstakes casino industry, known for its unique mechanics involving Gold Coins (GC) and Sweepstakes Coins (SC). In this guide, we will delve into what makes Modo Us stand out and how it compares to other similar platforms.",
+    "Whether you're an experienced player or new to sweepstakes casinos, understanding the core features, advantages, and limitations of Modo Us can enhance your gaming experience."
+  ],
+  "faqs": [
+    {
+      "question": "What are Gold Coins and Sweepstakes Coins in this topic?",
+      "answer": "Gold Coins are used for entertainment without real monetary value, while Sweepstakes Coins can be redeemed for prizes, subject to playthrough requirements."
+    },
+    {
+      "question": "Is this topic legal in all states?",
+      "answer": "this topic operates under sweepstakes laws and is not available in all states. Players must check state-specific regulations and eligibility requirements."
+    },
+    {
+      "question": "How do I redeem Sweepstakes Coins on this topic?",
+      "answer": "To redeem Sweepstakes Coins, players must meet specific playthrough requirements. Detailed instructions are available in this topic's terms and conditions."
+    },
+    {
+      "question": "Can I play Modo Us on my smartphone?",
+      "answer": "Yes, Modo Us offers a mobile-friendly platform, accessible on both iOS and Android devices, ensuring a seamless gaming experience on the go."
+    },
+    {
+      "question": "What should I consider when choosing a sweepstakes casino?",
+      "answer": "Consider game variety, bonus offerings, legal availability in your state, user reviews, and customer support quality when selecting a sweepstakes casino."
+    },
+    {
+      "question": "How does the loyalty program work at Modo Us?",
+      "answer": "Modo Us's loyalty program rewards players with bonus coins, exclusive event access, and personalized offers based on gameplay frequency and engagement."
+    }
+  ],
+  "relatedSlugs": []
+},
+  {
     slug: "pressvibepulse-com",
     customPath: "/pressvibepulse-com",
     title: "PressVibePulse Com: What It Is, Features, Content, and Safety Guide",
