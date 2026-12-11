@@ -33,6 +33,116 @@ export interface Article {
 
 export const ARTICLES: Article[] = [
   {
+  "slug": "ghost-of-yotei",
+  "customPath": "/ghost-of-yotei",
+  "title": "ghost of yotei: the complete editorial guide to story, lore, gameplay, setting, and what makes it different",
+  "excerpt": "This editorial guide breaks down ghost of yotei beyond basic announcement coverage, combining lore, gameplay analysis, cultural context, and practical buyer insight. It is built to answer what the game is, why it matters, how it differs from Ghost of Tsushima, and what players should watch closely.",
+  "categorySlug": "tech",
+  "categoryName": "Tech",
+  "publishedDate": "2026-12-11",
+  "modifiedDate": "2026-12-11",
+  "author": {
+    "name": "BrassSmile Editorial Desk",
+    "role": "Digital Publishing & Research Verification Team"
+  },
+  "readingTime": "19 min read",
+  "featuredImage": "/images/auto-ghost-of-yotei.webp",
+  "heroImageAlt": "ghost of yotei: the complete editorial guide to story, lore, gameplay, setting, and what makes it different",
+  "keyTakeaways": [
+    "ghost of yotei is positioned as a standalone successor spirit to Ghost of Tsushima, not just a simple continuation of Jin Sakai’s arc.",
+    "The game’s setting in early 1600s Ezo around Mount Yōtei gives it a distinct historical and cultural identity rooted in northern Japan.",
+    "Atsu’s revenge-driven journey, the Yōtei Six, and onryō-style symbolism appear central to the narrative’s emotional and thematic structure.",
+    "The biggest SEO-worthy entities around the game are Ainu culture, Mount Yōtei, feudal-era frontier politics, open-world exploration, and PS5-focused technical design.",
+    "Readers should separate confirmed details from fan speculation, especially around editions, multiplayer, expansion content, and release-window expectations."
+  ],
+  "toc": [
+    {
+      "id": "ghost-of-yotei-at-a-glance-what-is-confirmed-and-what-is-still-speculation-1",
+      "title": "ghost of yotei at a glance: what is confirmed and what is still speculation"
+    },
+    {
+      "id": "ghost-of-yotei-story-and-protagonist-why-atsu-changes-the-series-identity-2",
+      "title": "ghost of yotei story and protagonist: why Atsu changes the series identity"
+    },
+    {
+      "id": "ghost-of-yotei-setting-ezo-mount-y-tei-and-frontier-japan-3",
+      "title": "ghost of yotei setting: Ezo, Mount Yōtei, and frontier Japan"
+    },
+    {
+      "id": "ghost-of-yotei-and-cultural-depth-ainu-influence-onry-folklore-and-wolves-4",
+      "title": "ghost of yotei and cultural depth: Ainu influence, onryō folklore, and wolves"
+    },
+    {
+      "id": "gameplay-expectations-combat-traversal-open-world-structure-and-player-freedom-5",
+      "title": "Gameplay expectations: combat, traversal, open-world structure, and player freedom"
+    },
+    {
+      "id": "ghost-of-yotei-vs-ghost-of-tsushima-what-actually-needs-to-improve-6",
+      "title": "ghost of yotei vs Ghost of Tsushima: what actually needs to improve"
+    },
+    {
+      "id": "technical-outlook-ps5-performance-audio-visual-design-and-possible-pro-enhancements-7",
+      "title": "Technical outlook: PS5 performance, audio-visual design, and possible Pro enhancements"
+    },
+    {
+      "id": "editions-post-launch-support-and-community-interest-how-to-evaluate-the-broader-package-8",
+      "title": "Editions, post-launch support, and community interest: how to evaluate the broader package"
+    },
+    {
+      "id": "why-ghost-of-yotei-has-major-seo-potential-as-a-topic-9",
+      "title": "Why ghost of yotei has major SEO potential as a topic"
+    }
+  ],
+  "body": [
+    "ghost of yotei immediately stands out because it does something many high-profile sequels avoid: it changes hero, geography, and emotional framing while still preserving the identity of the series. Instead of simply revisiting Tsushima or extending Jin Sakai’s storyline, the game shifts to Ezo, the historical region tied to modern Hokkaido, and places Mount Yōtei at the center of its atmosphere. That move is more than cosmetic. It signals a colder, harsher frontier world, a different political reality, and a wider cultural field that includes Ainu influences, Japanese folklore, and revenge-driven mythmaking.",
+    "The result is a title that already carries more semantic depth than a standard action-adventure release. Search interest around Atsu, the Yōtei Six, onryō themes, wolves, feudal Japan, and PlayStation 5 technical features shows that audiences are not only asking when the game arrives, but what the title actually means. That matters for ranking content well on Google. Articles that merely repeat release details miss the larger picture: why the setting matters, how the story may function, what separates this world from Tsushima, and which cultural entities are essential for understanding the project.",
+    "This guide is built to be more useful than surface-level announcement pieces. It combines confirmed information, careful interpretation, historical context, gameplay expectations, and practical buyer guidance. If you want one page that explains the premise, the likely mechanics, the folklore subtext, the PS5 angle, and the most important comparisons, this is the version designed to answer all of it clearly."
+  ],
+  "faqs": [
+    {
+      "question": "1. What is ghost of yotei about?",
+      "answer": "ghost of yotei is a standalone action-adventure game centered on a new protagonist, Atsu, in early 1600s Ezo. The story appears to revolve around revenge, personal loss, and a hunt tied to a group often discussed as the Yōtei Six. It carries the spirit of Ghost of Tsushima while shifting to a darker, more frontier-driven setting and tone."
+    },
+    {
+      "question": "2. Is ghost of yotei a direct sequel to Ghost of Tsushima?",
+      "answer": "It is better understood as a franchise successor rather than a direct character continuation. The game keeps key pillars such as feudal Japanese setting, wandering-warrior identity, and cinematic combat, but it introduces a new lead, new region, and new historical context. That means newcomers should be able to start here without confusion."
+    },
+    {
+      "question": "3. Who is Atsu in ghost of yotei?",
+      "answer": "Atsu is the new central warrior figure and one of the most important entities associated with the game. Publicly discussed details frame her as a haunted, revenge-driven protagonist whose family tragedy sets the plot in motion. Her role seems designed to create a more intimate and emotionally volatile story than a large-scale war campaign."
+    },
+    {
+      "question": "4. Where is ghost of yotei set?",
+      "answer": "The game is set in Ezo, the historical region associated with present-day Hokkaido, near Mount Yōtei. This northern setting matters because it suggests colder climates, frontier pressures, and different cultural influences than Tsushima. It is one of the clearest reasons the title feels distinct from its predecessor."
+    },
+    {
+      "question": "5. What does the name ghost of yotei mean?",
+      "answer": "The title combines “ghost,” suggesting legend, fear, haunting, or vengeance, with “Yōtei,” referring to Mount Yōtei and the surrounding regional identity. Together, the phrase implies more than a location tag. It evokes a warrior whose presence becomes mythic, feared, and tied to a specific landscape shaped by memory and violence."
+    },
+    {
+      "question": "6. Will I need to play Ghost of Tsushima first?",
+      "answer": "Probably not. Everything publicly suggested points to a standalone structure with a new protagonist and self-contained story. Playing Ghost of Tsushima may help you appreciate the design lineage, combat philosophy, and tonal roots of the series, but it should not be a prerequisite for understanding Atsu’s journey or the Ezo setting."
+    },
+    {
+      "question": "7. What are the Yōtei Six?",
+      "answer": "The Yōtei Six appears to be the name associated with a central antagonist group or hunt structure in discussions around the game. While full official details may still be limited, the concept suggests multiple major enemies tied to Atsu’s revenge arc. If realized well, they could shape the game’s pacing, regional storytelling, and boss encounters."
+    },
+    {
+      "question": "8. Does ghost of yotei include Ainu culture?",
+      "answer": "The setting strongly invites Ainu cultural context because Ezo is historically connected to Ainu communities. However, readers should be careful not to assume every fan theory is confirmed. The best expectation is that regional culture, ecology, and frontier history may influence the game’s worldbuilding, and those elements should be assessed thoughtfully when more details emerge."
+    },
+    {
+      "question": "9. How is ghost of yotei different from Ghost of Tsushima?",
+      "answer": "The main differences are setting, protagonist, and emotional focus. Tsushima emphasized invasion, duty, and transformation under war. This game appears to lean into vengeance, haunting reputation, and northern frontier instability. If it also improves mission variety, side-content consequence, and enemy design, the difference will be meaningful rather than superficial."
+    },
+    {
+      "question": "10. What should players watch for before buying?",
+      "answer": "Focus on verified story scope, combat changes, performance quality, accessibility features, and whether the base edition feels complete. Avoid buying purely on rumor about expansions or multiplayer. The smartest approach is to wait for clear breakdowns of content, technical stability, and how effectively the game uses its Ezo setting and Atsu’s revenge arc."
+    }
+  ],
+  "relatedSlugs": []
+},
+  {
   "slug": "realtor-com",
   "customPath": "/realtor-com",
   "title": "realtor com: The Complete Guide to Listings, MLS Accuracy, Renter Tools, and Platform Legitimacy",
