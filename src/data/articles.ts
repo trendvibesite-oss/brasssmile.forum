@@ -33,6 +33,112 @@ export interface Article {
 
 export const ARTICLES: Article[] = [
   {
+  "slug": "jcpenney-kiosk",
+  "customPath": "/jcpenney-kiosk",
+  "title": "jcpenney kiosk: Complete Associate Login, JTime, Pay, Benefits, and Access Guide",
+  "excerpt": "The jcpenney kiosk is more than a simple login page; it is the hub many associates use for payroll, schedules, benefits, and tax records. This guide explains what it is, how to access it safely, and how to solve the issues that cause most login failures.",
+  "categorySlug": "business",
+  "categoryName": "Business",
+  "publishedDate": "2026-12-16",
+  "modifiedDate": "2026-12-16",
+  "author": {
+    "name": "BrassSmile Editorial Desk",
+    "role": "Digital Publishing & Research Verification Team"
+  },
+  "readingTime": "18 min read",
+  "featuredImage": "/images/auto-jcpenney-kiosk.webp",
+  "heroImageAlt": "jcpenney kiosk: Complete Associate Login, JTime, Pay, Benefits, and Access Guide",
+  "keyTakeaways": [
+    "The jcpenney kiosk usually refers to the employee self-service portal used by current and former associates for schedules, payroll, benefits, and tax records.",
+    "Many people confuse the portal with in-store service devices, but they serve different roles and should be understood separately.",
+    "Safe access starts with using official company entry points, verifying the page, and avoiding lookalike websites that imitate the login screen.",
+    "Most login problems come from password format mistakes, expired credentials, browser issues, or confusion between active and former associate access paths.",
+    "Former associate access can be time-sensitive, so important tax and payroll documents should be downloaded and stored securely when available."
+  ],
+  "toc": [
+    {
+      "id": "what-the-jcpenney-kiosk-actually-means-1",
+      "title": "What the jcpenney kiosk Actually Means"
+    },
+    {
+      "id": "jcpenney-kiosk-login-for-current-associates-2",
+      "title": "jcpenney kiosk Login for Current Associates"
+    },
+    {
+      "id": "jcpenney-kiosk-for-former-associates-3",
+      "title": "jcpenney kiosk for Former Associates"
+    },
+    {
+      "id": "features-inside-the-jcpenney-kiosk-dashboard-4",
+      "title": "Features Inside the jcpenney kiosk Dashboard"
+    },
+    {
+      "id": "security-and-official-access-verification-5",
+      "title": "Security and Official Access Verification"
+    },
+    {
+      "id": "common-problems-and-jcpenney-kiosk-troubleshooting-6",
+      "title": "Common Problems and jcpenney kiosk Troubleshooting"
+    },
+    {
+      "id": "mobile-access-in-store-tools-and-the-modern-retail-workflow-7",
+      "title": "Mobile Access, In-Store Tools, and the Modern Retail Workflow"
+    },
+    {
+      "id": "best-practices-to-use-the-jcpenney-kiosk-efficiently-8",
+      "title": "Best Practices to Use the jcpenney kiosk Efficiently"
+    }
+  ],
+  "body": [
+    "jcpenney kiosk is a search term with more than one meaning, and that confusion is exactly why so many online guides feel incomplete. In most cases, people searching this phrase want the employee self-service portal used to check pay stubs, JTime schedules, benefits, W-2 forms, and account details. In other cases, they are actually referring to the in-store associate tools and handheld retail technology used on the sales floor. A useful guide has to separate those meanings clearly instead of blending them into one vague explanation.",
+    "That distinction matters because the user intent behind this keyword is usually urgent. A current associate may need tomorrow’s shift details, a former employee may be trying to retrieve tax documents before access changes, or a new hire may be entering credentials for the first time. When those users land on thin content packed with repeated phrases and no verification steps, they often waste time on unofficial pages or outdated instructions. A strong resource should answer immediate questions, but it should also reduce risk.",
+    "This editorial guide does both. It explains what the portal covers, how access works for current and former associates, where JTime fits in, what common errors actually mean, and why the company’s internal kiosk ecosystem affects both employees and customer experience. Just as importantly, it lays out practical checks that help you confirm you are using the correct system before you type a password."
+  ],
+  "faqs": [
+    {
+      "question": "1. What is the jcpenney kiosk?",
+      "answer": "The term usually refers to the employee self-service system used by current and former associates. It helps users access payroll records, schedule information, benefits, tax documents, and certain personal employment details. In some contexts, people also use the phrase for in-store associate technology, which is why many searchers get mixed results."
+    },
+    {
+      "question": "2. Is the jcpenney kiosk only for current employees?",
+      "answer": "No. Current associates are the main users, but former employees may also have a separate access route for specific records such as W-2 forms or historical pay information. The available features may be more limited after separation, so it is best to retrieve and save important documents as soon as access is available."
+    },
+    {
+      "question": "3. Can I check my JTime schedule through the kiosk?",
+      "answer": "In many cases, yes. Schedule access is one of the most common reasons associates use the portal or related workforce tools. Depending on how the system is organized, JTime functions may appear under a dedicated schedule section or within a broader workforce menu. Labels can vary, so look carefully through the dashboard."
+    },
+    {
+      "question": "4. Why is my login not working?",
+      "answer": "Most login problems come from incorrect credentials, outdated saved passwords, choosing the wrong path for active or former associate status, or browser-related issues. Re-enter your details manually, clear the browser cache, and try a clean session. If that fails after careful attempts, the issue may require account support or verification help."
+    },
+    {
+      "question": "5. Can former associates still get tax documents?",
+      "answer": "Usually, that is one of the main reasons former associate access exists. Tax forms such as W-2 records may remain available through a dedicated route for a certain period. Because access rules can change, former employees should download and securely store their records as soon as they successfully sign in."
+    },
+    {
+      "question": "6. Is there a mobile app for the kiosk?",
+      "answer": "Many users access the system through a mobile browser rather than a standalone app. Some pages may work reasonably well on phones, but full functionality can depend on the device, browser, and feature being used. For tasks involving forms or detailed records, a desktop or laptop often provides a smoother experience."
+    },
+    {
+      "question": "7. How do I know I am on the official access page?",
+      "answer": "Look for a clean company-controlled sign-in flow and avoid pages filled with ads, suspicious redirects, or requests for unusual personal information. If the page seems low quality or inconsistent with an employer portal, stop immediately. A cautious start is the best defense against unofficial or misleading login pages."
+    },
+    {
+      "question": "8. What should I do after downloading my pay stubs or W-2?",
+      "answer": "Save the files in a secure folder on a private device, and consider creating organized subfolders by year. If the documents contain personal or financial information, avoid leaving them on shared computers or public devices. Logging out fully after downloading records is also an important final step."
+    },
+    {
+      "question": "9. Does the kiosk help customers too?",
+      "answer": "Not directly in the same way the employee portal helps associates, but related in-store tools can improve customer service. Sales-floor technology can support inventory checks, order help, returns, and loyalty lookups. Better internal systems usually lead to faster assistance and fewer delays for shoppers in the store."
+    },
+    {
+      "question": "10. When should I contact support instead of troubleshooting myself?",
+      "answer": "You should escalate when repeated careful logins fail, key records are missing, personal data looks incorrect, or the former associate route is unavailable. Support is also appropriate when your account appears locked or when identity verification is needed. Self-troubleshooting is useful, but some access problems can only be resolved internally."
+    }
+  ],
+  "relatedSlugs": []
+},
+  {
   "slug": "eleads-login",
   "customPath": "/eleads-login",
   "title": "Eleads Login: The Complete Guide to Secure CRM Access, SSO, Troubleshooting, and Dealership Setup",
