@@ -33,6 +33,112 @@ export interface Article {
 
 export const ARTICLES: Article[] = [
   {
+  "slug": "jared-isaacman-harbortouch",
+  "customPath": "/jared-isaacman-harbortouch",
+  "title": "Jared Isaacman Harbortouch: From Basement Startup to Payments Powerhouse",
+  "excerpt": "This editorial guide examines how a teenage founder turned a small payment-processing venture into a serious force in commerce technology. It also explains why the Harbortouch chapter remains central to understanding Jared Isaacman’s rise in business.",
+  "categorySlug": "business",
+  "categoryName": "Business",
+  "publishedDate": "2026-12-25",
+  "modifiedDate": "2026-12-25",
+  "author": {
+    "name": "BrassSmile Editorial Desk",
+    "role": "Digital Publishing & Research Verification Team"
+  },
+  "readingTime": "16 min read",
+  "featuredImage": "/images/auto-jared-isaacman-harbortouch.webp",
+  "heroImageAlt": "Jared Isaacman Harbortouch: From Basement Startup to Payments Powerhouse",
+  "keyTakeaways": [
+    "Jared Isaacman’s early company roots trace back to a scrappy merchant services business that later became strongly associated with Harbortouch and then Shift4.",
+    "The company’s growth was not just about sales volume; it came from timing, vertical specialization, recurring merchant relationships, and product evolution.",
+    "Harbortouch stood out by leaning into POS distribution, bundled service, and merchant-facing simplicity during a period of fragmentation in payments.",
+    "The story includes both impressive scaling and more complicated questions around competition, disputes, and strategic repositioning.",
+    "For entrepreneurs, the most useful lesson is not hype but execution: market selection, sales discipline, capital strategy, and the willingness to evolve."
+  ],
+  "toc": [
+    {
+      "id": "the-early-story-of-jared-isaacman-harbortouch-1",
+      "title": "The Early Story of Jared Isaacman Harbortouch"
+    },
+    {
+      "id": "why-the-payments-industry-was-ripe-for-harbortouch-2",
+      "title": "Why the Payments Industry Was Ripe for Harbortouch"
+    },
+    {
+      "id": "jared-isaacman-harbortouch-and-the-business-model-that-scaled-3",
+      "title": "Jared Isaacman Harbortouch and the Business Model That Scaled"
+    },
+    {
+      "id": "product-evolution-from-processing-to-commerce-infrastructure-4",
+      "title": "Product Evolution: From Processing to Commerce Infrastructure"
+    },
+    {
+      "id": "milestones-growth-signals-and-capital-strategy-5",
+      "title": "Milestones, Growth Signals, and Capital Strategy"
+    },
+    {
+      "id": "competition-challenges-and-the-less-polished-side-of-the-story-6",
+      "title": "Competition, Challenges, and the Less-Polished Side of the Story"
+    },
+    {
+      "id": "strategic-lessons-entrepreneurs-can-take-from-this-story-7",
+      "title": "Strategic Lessons Entrepreneurs Can Take From This Story"
+    },
+    {
+      "id": "the-lasting-legacy-of-harbortouch-in-isaacman-s-career-8",
+      "title": "The Lasting Legacy of Harbortouch in Isaacman’s Career"
+    }
+  ],
+  "body": [
+    "jared isaacman harbortouch is one of those search phrases people use when they are trying to connect a well-known modern entrepreneur with the company-building chapter that actually created his business foundation. Long before space missions, billionaire headlines, and mainstream recognition, Isaacman was best known in payments and merchant services circles for building a company that started small, sold aggressively, and grew into a major force serving merchants across the United States.",
+    "What makes this story worth revisiting is that it sits at the intersection of several high-interest themes: teenage entrepreneurship, bootstrapping, payment technology, point-of-sale innovation, private equity, and brand evolution. Many quick summaries reduce the story to a tidy “started in a basement and made it big” narrative. That version misses the harder, more useful truth: success came from years of operational focus in a crowded, often opaque industry where margins, merchant retention, and product reliability mattered more than image.",
+    "This guide takes a broader editorial view. Instead of repeating a surface-level biography, it breaks down the Harbortouch era in context: how the company emerged, how the payments landscape helped shape its strategy, what differentiated the platform, where major milestones changed the business, and what entrepreneurs can still learn from it today."
+  ],
+  "faqs": [
+    {
+      "question": "1. Who is Jared Isaacman in relation to Harbortouch?",
+      "answer": "Jared Isaacman is the entrepreneur widely associated with the growth of the payments business that became known through Harbortouch and later evolved into the broader Shift4 story. He built his reputation first in merchant services and POS, long before he became famous for aviation and space-related achievements."
+    },
+    {
+      "question": "2. Was Harbortouch the original company name?",
+      "answer": "Not exactly. The business roots are commonly tied to United Bank Card in its earlier merchant-services phase. Harbortouch became a more visible brand as the company expanded into POS and integrated merchant solutions. Later, the larger corporate identity became more closely aligned with Shift4 Payments."
+    },
+    {
+      "question": "3. Why is the Harbortouch chapter so important?",
+      "answer": "Because it explains how Isaacman built his operational credibility and wealth. The Harbortouch phase shows how he moved beyond simple payment processing into a more defensible merchant technology model. It is the clearest business foundation for understanding his later profile and influence."
+    },
+    {
+      "question": "4. What made Harbortouch different from other payment companies?",
+      "answer": "Its appeal came from combining merchant processing with POS tools, hardware, support, and a more bundled customer experience. In a fragmented market, that simplified life for merchants. The company was not selling just card acceptance; it was trying to become a more central commerce technology partner."
+    },
+    {
+      "question": "5. Did Harbortouch help lead to Shift4 Payments?",
+      "answer": "Yes, in the sense that Harbortouch was part of the broader business evolution that fed into Shift4’s growth and identity. The transition reflected a strategic shift from a merchant-facing bundled service model toward a larger, more platform-oriented payments technology company."
+    },
+    {
+      "question": "6. What role did Searchlight Capital Partners play?",
+      "answer": "Searchlight Capital Partners invested in the company during a key growth period. That kind of investment typically signals institutional confidence in the business model, leadership, and scaling potential. It also often helps formalize expansion plans and strengthen strategic positioning in a competitive market."
+    },
+    {
+      "question": "7. Was the company fully bootstrapped the whole time?",
+      "answer": "Its early stages are strongly associated with a bootstrap mindset, especially around sales, cash flow, and merchant growth. Over time, as the company reached greater scale, institutional capital became part of the story. That combination of early bootstrapping and later investment is common in successful growth businesses."
+    },
+    {
+      "question": "8. Were there controversies or disputes tied to the business?",
+      "answer": "Like many fast-growing companies in payments and fintech, the broader business story has included disputes and competitive friction. That does not erase the company’s achievements, but it does remind readers that growth in merchant services often involves legal, contractual, and strategic complexity."
+    },
+    {
+      "question": "9. What can entrepreneurs learn from this story?",
+      "answer": "The biggest lessons are practical: enter a market with recurring revenue, solve a clear operational problem, make switching inconvenient through value, and evolve the brand as the business grows. It is also a reminder that disciplined execution often matters more than flashy startup narratives."
+    },
+    {
+      "question": "10. Is Harbortouch still relevant as a search topic today?",
+      "answer": "Absolutely. People still search it because it represents the origin of Isaacman’s business success. Even though the later Shift4 identity is more prominent in public markets and broader fintech discussions, Harbortouch remains a key part of the entrepreneurial timeline readers want to understand."
+    }
+  ],
+  "relatedSlugs": []
+},
+  {
   "slug": "dark-shadow-on-computer-screen",
   "customPath": "/dark-shadow-on-computer-screen",
   "title": "Dark Shadow on Computer Screen: Complete Troubleshooting Guide for Monitors and Laptops",
